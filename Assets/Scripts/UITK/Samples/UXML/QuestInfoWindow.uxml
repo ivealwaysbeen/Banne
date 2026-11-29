@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element" xmlns:s="UITK.Samples">
+    <s:QuestInfoWindow title="QUEST INFO" class="questinfo-window">
+        <ui:VisualElement class="page-dark questinfo-page">
+            <ui:VisualElement name="empty-state" class="questinfo-empty">
+                <e:EImage name="empty-arrow" class="questinfo-empty__icon" />
+                <ui:Label text="왼쪽에서 퀘스트를 선택하면&#10;자세한 정보를 확인할 수 있습니다." class="questinfo-empty__text" />
+            </ui:VisualElement>
+            <ui:VisualElement name="detail" class="questinfo-detail">
+                <ui:VisualElement class="questinfo-head">
+                    <ui:Label name="quest-chip" text="일반" class="chip" />
+                    <ui:Label name="quest-region" text="" class="questinfo-region" />
+                </ui:VisualElement>
+                <ui:Label name="quest-title" text="" class="questinfo-title" />
+                <ui:Label name="quest-desc" text="" class="questinfo-desc" />
+                <ui:Label text="진행도" class="questinfo-caption" />
+                <e:EProgressBar name="quest-progress" class="questinfo-progress e-progress--quest" />
+                <ui:Label text="보상" class="questinfo-caption" />
+                <ui:VisualElement name="rewards" class="questinfo-rewards" />
+                <e:EDropdown name="difficulty" label="난이도" class="questinfo-difficulty" />
+                <ui:VisualElement class="flex-spacer" />
+                <ui:VisualElement class="questinfo-actions">
+                    <e:EButton name="giveup-button" text="포기" />
+                    <e:EButton name="action-button" text="수락" class="e-button--accent" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </s:QuestInfoWindow>
+</ui:UXML>

@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element" xmlns:s="UITK.Samples">
+    <s:QuestWindow title="QUEST" class="quest-window">
+        <e:ETabView name="quest-tabs" class="tab-bar-only" />
+        <ui:VisualElement class="page quest-page">
+            <ui:VisualElement class="quest-filters">
+                <ui:Toggle name="filter-all" label="전체 퀘스트" class="quest-filter-all" />
+                <ui:VisualElement name="filter-row" class="quest-filter-row" />
+            </ui:VisualElement>
+            <e:EListView name="quest-list" class="quest-list" item-height="20" />
+        </ui:VisualElement>
+        <ui:VisualElement class="window-footer">
+            <e:EButton name="help-button" text="?" class="e-button--square e-button--round" />
+            <ui:VisualElement class="flex-spacer" />
+            <e:ETextField name="search-field" class="quest-search" />
+        </ui:VisualElement>
+    </s:QuestWindow>
+</ui:UXML>

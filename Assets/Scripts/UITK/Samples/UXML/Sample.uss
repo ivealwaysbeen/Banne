@@ -1,0 +1,647 @@
+/* ===== UITK 샘플 전용 스타일 (SampleBootstrap이 Screen/World 루트에 추가) ===== */
+
+.flex-spacer { flex-grow: 1; }
+
+/* ---------- 공통 페이지 ---------- */
+/* 고정 줄은 줄어들지 않음(공간 부족은 스크롤 영역이 흡수) */
+.tab-bar-only, .window-footer, .page-header, .page-bottom,
+.inv-toolbar, .inv-money, .inv-tools, .quest-filters,
+.questinfo-head, .questinfo-actions, .settings-row, .hud-chat__input {
+    flex-shrink: 0;
+}
+.page, .page-dark {
+    min-height: 0;
+}
+.tab-bar-only {
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-bottom: 3px;
+}
+.tab-bar-only .unity-tab-view__content-container,
+.tab-bar-only .unity-tab-view__content-viewport {
+    display: none;
+}
+.page {
+    flex-grow: 1;
+    background-color: rgb(226, 230, 236);
+    border-radius: 3px;
+    border-width: 1px;
+    border-color: rgb(140, 150, 164);
+    padding: 4px;
+    color: var(--e-text-dark);
+}
+.page .unity-label {
+    color: var(--e-text-dark);
+}
+.page-dark {
+    flex-grow: 1;
+    background-color: rgba(10, 16, 24, 0.55);
+    border-radius: 3px;
+    border-width: 1px;
+    border-color: rgb(60, 74, 92);
+    padding: 6px;
+}
+.window-footer {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+.window-footer > .e-button {
+    margin-left: 3px;
+}
+.footer-icons {
+    flex-direction: row;
+}
+.footer-icons > .e-button {
+    margin-left: 2px;
+}
+.e-button--square .e-button__icon {
+    margin-right: 0;
+}
+
+.chip {
+    font-size: 9px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    border-radius: 7px;
+    padding: 0 6px;
+    height: 14px;
+    -unity-text-align: middle-center;
+    margin-right: 4px;
+    min-width: 30px;
+    background-color: rgb(120, 130, 140);
+}
+.page .chip { color: rgb(255, 255, 255); }
+.chip--main { background-color: rgb(196, 140, 80); }
+.chip--job { background-color: rgb(170, 140, 110); }
+.chip--normal { background-color: rgb(130, 180, 40); }
+.chip--level { background-color: rgb(80, 150, 200); min-width: 0; }
+
+/* ---------- 스킬 창 ---------- */
+.skill-window {
+    width: 300px;
+    height: 400px;
+}
+.page-header {
+    flex-direction: row;
+    align-items: center;
+    height: 26px;
+    margin-bottom: 4px;
+}
+.page-header__icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+}
+.page-header__title {
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+.page-header__sub {
+    font-size: 10px;
+    color: rgb(110, 118, 130);
+    margin-right: 4px;
+    -unity-font-style: bold;
+}
+.skill-scroll {
+    flex-grow: 1;
+}
+.skill-section {
+    flex-direction: row;
+    align-items: center;
+    height: 26px;
+    padding: 0 6px;
+    border-radius: 3px;
+    margin: 2px 2px 3px 0;
+}
+.skill-section--active { background-color: rgb(150, 186, 40); }
+.skill-section--passive { background-color: rgb(40, 170, 200); }
+.skill-section__title {
+    -unity-font-style: bold;
+    font-size: 12px;
+}
+.page .skill-section__title { color: rgb(255, 255, 255); }
+.skill-pill {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    padding: 0 8px;
+    height: 16px;
+}
+.page .skill-pill__label { color: rgb(230, 250, 200); font-size: 9px; -unity-font-style: bold; margin-right: 6px; }
+.page .skill-pill__value { color: rgb(255, 255, 255); font-size: 10px; -unity-font-style: bold; }
+.skill-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    margin-right: 2px;
+}
+.skill-card {
+    width: 49%;
+    height: 50px;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(204, 210, 218);
+    border-width: 1px;
+    border-color: rgb(170, 178, 190);
+    border-radius: 3px;
+    margin-bottom: 3px;
+    padding: 3px;
+}
+.skill-card--empty {
+    justify-content: center;
+    background-color: rgb(214, 218, 224);
+}
+.skill-card__star {
+    width: 24px;
+    height: 24px;
+    opacity: 0.6;
+}
+.skill-card__slot {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+.skill-card__slot .e-slot__icon {
+    width: 32px;
+    height: 32px;
+}
+.skill-card--unlearned .e-slot__icon {
+    filter: grayscale(1);
+    opacity: 0.55;
+}
+.skill-card__info {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 4px;
+    overflow: hidden;
+}
+.page .skill-card__name {
+    background-color: rgb(110, 120, 134);
+    color: rgb(255, 255, 255);
+    border-radius: 7px;
+    padding: 0 6px;
+    height: 15px;
+    font-size: 10px;
+    -unity-font-style: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.skill-card__row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 3px;
+    padding-left: 4px;
+}
+.page .skill-card__level {
+    font-size: 10px;
+    -unity-font-style: bold;
+    margin-right: 4px;
+}
+.skill-card__up {
+    width: 16px;
+    height: 16px;
+    min-height: 16px;
+    padding: 0;
+    position: absolute;
+    right: 2px;
+    bottom: 2px;
+    font-size: 11px;
+    border-radius: 8px;
+    background-color: rgb(236, 168, 40);
+}
+.page-bottom {
+    flex-direction: row;
+    margin-top: 4px;
+}
+.page-bottom > .e-button { margin-left: 3px; }
+
+/* ---------- 인벤토리 ---------- */
+.inventory-window {
+    width: 240px;
+    height: 400px;
+}
+.inventory-window--compact {
+    height: 260px;
+}
+.inv-toolbar {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 4px;
+}
+.inv-toolbar > .e-button {
+    margin-right: 2px;
+    padding: 2px 5px;
+}
+.inv-toolbar > * {
+    flex-shrink: 0;            /* 폭이 모자라도 찌그러지지 않게 */
+}
+.inv-lock { margin-left: 2px; }
+.page .inv-capacity {
+    background-color: rgb(140, 150, 164);
+    color: rgb(255, 255, 255);
+    border-radius: 7px;
+    padding: 0 6px;
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+.inv-grid {
+    flex-grow: 1;
+    background-color: rgb(246, 247, 249);
+    border-radius: 3px;
+    padding: 2px;
+}
+.inv-money {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(250, 250, 250);
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgb(180, 186, 196);
+    height: 18px;
+    margin-top: 3px;
+    padding: 0 6px;
+}
+.inv-money__icon {
+    width: 12px;
+    height: 12px;
+}
+.page .inv-money__value {
+    flex-grow: 1;
+    -unity-text-align: middle-right;
+    font-size: 11px;
+}
+.inv-tools {
+    flex-direction: row;
+    margin-top: 4px;
+}
+.inv-tools > .e-button {
+    margin-left: 2px;
+    padding: 2px 6px;
+}
+
+/* ---------- 퀘스트 ---------- */
+.quest-window {
+    width: 330px;
+    height: 400px;
+}
+.quest-filters {
+    background-color: rgb(206, 212, 220);
+    border-radius: 3px;
+    padding: 4px;
+    margin-bottom: 4px;
+}
+.quest-filter-all {
+    margin-bottom: 3px;
+    align-self: flex-start;    /* 가로 전체로 늘어나면 빈 곳을 눌러도 토글됨 */
+}
+.quest-filter-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.quest-filter {
+    margin-right: 6px;
+}
+.page .quest-filters .unity-label {
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+.quest-list {
+    flex-grow: 1;
+}
+.quest-row {
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    border-radius: 2px;
+    padding: 0 4px;
+    margin: 0;
+    -unity-font-style: normal;
+}
+.quest-row:hover {
+    background-color: rgba(60, 120, 160, 0.12);
+}
+.quest-row--header {
+    background-color: rgb(150, 160, 174);
+}
+.quest-row--header:hover {
+    background-color: rgb(140, 152, 168);
+}
+.quest-row--selected {
+    background-color: rgba(60, 160, 200, 0.28);
+}
+.quest-row__head, .quest-row__body {
+    flex-direction: row;
+    align-items: center;
+}
+.page .quest-row__group {
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    font-size: 11px;
+    margin-right: 6px;
+}
+.page .quest-row__count {
+    background-color: rgba(0, 0, 0, 0.25);
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 0 5px;
+    font-size: 9px;
+}
+.page .quest-row__arrow {
+    color: rgb(255, 255, 255);
+    font-size: 9px;
+}
+.page .quest-row__title {
+    font-size: 11px;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.page .quest-row--available .quest-row__title {
+    color: rgb(110, 118, 130);
+}
+.quest-search {
+    width: 200px;
+}
+
+/* ---------- 퀘스트 정보 ---------- */
+.questinfo-window {
+    width: 260px;
+    height: 400px;
+}
+.questinfo-empty {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+.questinfo-empty__icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 8px;
+}
+.questinfo-empty__text {
+    -unity-text-align: middle-center;
+    white-space: normal;
+    -unity-font-style: bold;
+}
+.questinfo-detail {
+    flex-grow: 1;
+}
+.questinfo-head {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 4px;
+}
+.questinfo-region {
+    color: var(--e-text-muted);
+    font-size: 10px;
+}
+.questinfo-title {
+    font-size: 13px;
+    -unity-font-style: bold;
+    white-space: normal;
+    color: var(--e-gold);
+    margin-bottom: 6px;
+}
+.questinfo-desc {
+    white-space: normal;
+    color: var(--e-text-muted);
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+.questinfo-caption {
+    font-size: 10px;
+    -unity-font-style: bold;
+    color: var(--e-accent);
+    margin: 4px 0 3px 0;
+}
+.questinfo-progress {
+    height: 14px;
+}
+.questinfo-rewards {
+    flex-direction: row;
+    align-items: center;
+}
+.reward-slot {
+    margin-right: 4px;
+}
+.reward-exp {
+    color: var(--e-gold);
+    -unity-font-style: bold;
+    font-size: 11px;
+    margin-left: 4px;
+}
+.questinfo-difficulty {
+    margin-top: 8px;
+}
+.questinfo-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.questinfo-actions > .e-button {
+    margin-left: 4px;
+    min-width: 64px;
+}
+
+/* ---------- 설정 ---------- */
+.settings-window {
+    width: 280px;
+}
+.settings-caption {
+    color: var(--e-accent);
+    -unity-font-style: bold;
+    font-size: 11px;
+    margin: 4px 0 2px 0;
+}
+.settings-row {
+    flex-direction: row;
+    align-items: center;
+}
+.settings-slider {
+    flex-grow: 1;
+}
+.settings-value {
+    width: 28px;
+    -unity-text-align: middle-right;
+}
+.settings-dropdown, .settings-toggle, .settings-radio, .settings-int {
+    margin: 2px 0;
+}
+.settings-radio .unity-label, .settings-int .unity-label {
+    min-width: 60px;
+}
+.settings-foldout {
+    margin-top: 4px;
+}
+.settings-info {
+    color: var(--e-text-muted);
+    font-size: 10px;
+    margin-top: 6px;
+}
+.settings-buttons {
+    flex-direction: row;
+    margin-top: 6px;
+}
+.settings-buttons > .e-button { margin-right: 4px; }
+
+/* ---------- 툴팁 내용 ---------- */
+.tip__name { -unity-font-style: bold; font-size: 12px; color: rgb(255, 255, 255); }
+.tip__name--rare { color: rgb(110, 180, 255); }
+.tip__name--epic { color: rgb(200, 130, 255); }
+.tip__name--unique { color: rgb(255, 210, 70); }
+.tip__name--legend { color: rgb(140, 230, 90); }
+.tip__grade { color: var(--e-text-muted); font-size: 10px; margin-bottom: 4px; }
+.tip__row { flex-direction: row; margin-bottom: 4px; }
+.tip__icon { width: 32px; height: 32px; margin-right: 6px; background-color: rgba(255, 255, 255, 0.08); }
+.tip__stat { font-size: 11px; }
+.tip__locked { font-size: 10px; color: rgb(140, 220, 90); }
+.tip__desc { white-space: normal; font-size: 11px; color: rgb(210, 216, 224); }
+.tip__hint { font-size: 9px; color: var(--e-text-dim); margin-top: 4px; }
+
+/* ---------- HUD ---------- */
+.hud {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+.hud-status {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    width: 230px;
+    flex-direction: row;
+    background-color: var(--e-panel);
+    border-width: 1px;
+    border-color: var(--e-border);
+    border-radius: 4px;
+    padding: 4px;
+}
+.hud-portrait {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 3px;
+    margin-right: 6px;
+}
+.hud-status__info { flex-grow: 1; }
+.hud-status__row { flex-direction: row; align-items: center; margin-bottom: 2px; }
+.hud-level { color: var(--e-gold); -unity-font-style: bold; margin-right: 6px; }
+.hud-name { -unity-font-style: bold; }
+.hud-bar { height: 12px; margin-bottom: 2px; }
+
+.hud-minimap {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    width: 160px;
+    height: 110px;
+    background-color: var(--e-panel);
+    border-width: 1px;
+    border-color: var(--e-border);
+    border-radius: 4px;
+    padding: 3px;
+}
+.hud-minimap__title { font-size: 10px; color: var(--e-gold); -unity-font-style: bold; margin-bottom: 2px; }
+.hud-minimap__area {
+    flex-grow: 1;
+    background-color: rgb(52, 80, 60);
+    border-radius: 2px;
+    overflow: hidden;
+}
+.minimap-dot {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 3px;
+    background-color: rgb(255, 120, 100);
+}
+.minimap-dot--player {
+    background-color: rgb(255, 240, 80);
+    width: 4px;
+    height: 4px;
+}
+
+.hud-menu {
+    position: absolute;
+}
+.landscape .hud-menu {
+    right: 8px;
+    top: 126px;
+}
+.portrait .hud-menu {
+    left: 0;
+    right: 0;
+    bottom: 64px;
+    align-items: center;
+}
+.menu--landscape {
+    width: 110px;
+}
+.menu--landscape > .menu-button {
+    margin-bottom: 3px;
+    height: 24px;
+    justify-content: flex-start;
+}
+.menu--portrait {
+    flex-direction: row;
+}
+.menu--portrait > .menu-button {
+    margin: 0 2px;
+    min-width: 48px;
+    height: 30px;
+}
+
+.hud-chat {
+    position: absolute;
+    left: 8px;
+    bottom: 26px;
+    width: 300px;
+    height: 150px;
+    background-color: rgba(0, 0, 0, 0.45);
+    border-radius: 4px;
+    padding: 4px;
+}
+.portrait .hud-chat {
+    bottom: 104px;
+    height: 110px;
+}
+.hud-chat__log { flex-grow: 1; }
+.chat-line { font-size: 11px; white-space: nowrap; }
+.hud-chat__input { margin-top: 3px; }
+
+.hud-quickslots {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    translate: -50% 0;
+    flex-direction: row;
+    background-color: var(--e-panel);
+    border-width: 1px;
+    border-color: var(--e-border);
+    border-radius: 4px;
+    padding: 3px;
+}
+.landscape .hud-quickslots {
+    left: auto;
+    right: 8px;
+    translate: 0 0;
+}
+.quick-slot { margin: 0 1px; }
+
+.hud-exp {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 14px;
+}

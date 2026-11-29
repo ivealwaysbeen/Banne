@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element">
+    <ui:VisualElement class="menu menu--portrait">
+        <e:EButton name="menu-skill" text="스킬" class="menu-button" />
+        <e:EButton name="menu-inventory" text="가방" class="menu-button" />
+        <e:EButton name="menu-quest" text="퀘스트" class="menu-button" />
+        <e:EButton name="menu-settings" text="설정" class="menu-button" />
+        <e:EButton name="menu-help" text="?" class="menu-button e-button--accent" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,19 @@
+{
+    "name": "UITK.Editor",
+    "rootNamespace": "UITK.Editor",
+    "references": [
+        "UITK.Runtime",
+        "UITK.Samples"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

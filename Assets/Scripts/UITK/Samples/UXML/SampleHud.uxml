@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element">
+    <ui:VisualElement name="hud" class="hud" picking-mode="Ignore">
+        <ui:VisualElement name="status" class="hud-status">
+            <e:EImage name="char-portrait" class="hud-portrait" />
+            <ui:VisualElement class="hud-status__info">
+                <ui:VisualElement class="hud-status__row">
+                    <ui:Label name="char-level" text="Lv.37" class="hud-level" />
+                    <ui:Label name="char-name" text="모험가" class="hud-name" />
+                </ui:VisualElement>
+                <e:EProgressBar name="hp-bar" class="hud-bar" high-value="5420" value="5420" />
+                <e:EProgressBar name="mp-bar" class="hud-bar e-progress--mp" high-value="3100" value="3100" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="minimap" class="hud-minimap e-snap-target">
+            <ui:Label text="미니맵 · 숲의 마을" class="hud-minimap__title" />
+            <ui:VisualElement name="minimap-area" class="hud-minimap__area" />
+        </ui:VisualElement>
+        <e:EAdaptive name="menu" class="hud-menu" />
+        <ui:VisualElement name="chat" class="hud-chat">
+            <e:EListView name="chat-log" class="hud-chat__log" item-height="16" />
+            <e:ETextField name="chat-input" class="hud-chat__input" />
+        </ui:VisualElement>
+        <ui:VisualElement name="quickslots" class="hud-quickslots e-snap-target" />
+        <e:EProgressBar name="exp-bar" class="hud-exp e-progress--exp" high-value="100" value="35" />
+    </ui:VisualElement>
+</ui:UXML>

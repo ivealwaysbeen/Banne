@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35e83bbd36dfaeb4bb2e56beedbfbd91, type: 3}
+  m_Name: UITKConfig
+  m_EditorClassIdentifier: UITK.Runtime::UITK.Manager.UITKConfig
+  theme: {fileID: -4733365628477956816, guid: 01a5260a928fa9648a2116491761579f, type: 3}
+  referenceResolution: {x: 1280, y: 720}
+  osFontNames:
+  - Malgun Gothic
+  - Apple SD Gothic Neo
+  - Noto Sans CJK KR
+  - Noto Sans KR
+  longPressTime: 0.5
+  doubleClickTime: 0.3
+  liftTime: 0.3
+  dragThreshold: 8
+  snapDistance: 12
+  tooltipHoverDelay: 0.3
+  toastDuration: 2
+  toastMax: 3
+  worldSortByScreenY: 1

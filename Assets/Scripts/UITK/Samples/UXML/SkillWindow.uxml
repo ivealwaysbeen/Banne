@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element" xmlns:s="UITK.Samples">
+    <s:SkillWindow title="SKILL" class="skill-window">
+        <e:ETabView name="skill-tabs" class="tab-bar-only" />
+        <ui:VisualElement class="page skill-page">
+            <ui:VisualElement class="page-header">
+                <e:EImage name="page-icon" class="page-header__icon" />
+                <ui:Label name="page-title" text="기본 스킬" class="page-header__title" />
+                <ui:VisualElement class="flex-spacer" />
+                <ui:Label text="SKILL POINT" class="page-header__sub" />
+                <e:EButton name="sp-button" text="›" class="e-button--square e-button--accent" />
+            </ui:VisualElement>
+            <e:EScrollView name="skill-scroll" class="skill-scroll" />
+            <ui:VisualElement class="page-bottom">
+                <e:EButton name="ride-button" text="탈것" class="e-button--round e-button--light" />
+                <ui:VisualElement class="flex-spacer" />
+                <e:EButton name="guild-button" text="길드 스킬" class="e-button--round e-button--light" />
+                <e:EButton name="link-button" text="공유 스킬" class="e-button--round e-button--light" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="window-footer">
+            <e:EButton name="help-button" text="?" class="e-button--square e-button--round" />
+            <ui:VisualElement class="flex-spacer" />
+            <e:EButton name="fav-button" text="즐겨찾기" />
+            <e:EButton name="seq-button" text="스킬 순서" />
+            <e:EButton name="macro-button" text="매크로" />
+        </ui:VisualElement>
+    </s:SkillWindow>
+</ui:UXML>

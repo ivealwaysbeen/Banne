@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element" xmlns:s="UITK.Samples">
+    <s:InventoryWindow title="INVENTORY" class="inventory-window">
+        <e:ETabView name="inv-tabs" class="tab-bar-only" />
+        <ui:VisualElement class="page inv-page">
+            <ui:VisualElement class="inv-toolbar">
+                <e:EButton name="sort-button" text="정렬" class="e-button--accent" />
+                <e:EButton name="pin-button" text="스냅" />
+                <ui:Toggle name="lock-toggle" label="잠금" class="inv-lock" />
+                <ui:VisualElement class="flex-spacer" />
+                <ui:Label name="capacity" text="0 / 300" class="inv-capacity" />
+            </ui:VisualElement>
+            <e:EGridView name="inv-grid" class="inv-grid" cell-width="38" cell-height="38" spacing="2" />
+            <ui:VisualElement class="inv-money">
+                <e:EImage name="coin-icon" class="inv-money__icon" />
+                <ui:Label name="money-label" text="0" class="inv-money__value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="inv-money">
+                <e:EImage name="point-icon" class="inv-money__icon" />
+                <ui:Label name="point-label" text="0" class="inv-money__value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="inv-tools">
+                <ui:VisualElement class="flex-spacer" />
+                <e:EButton name="disassemble-button" text="분해" class="e-button--light" />
+                <e:EButton name="combine-button" text="합성" class="e-button--light" />
+                <e:EButton name="upgrade-button" text="강화" class="e-button--light" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="window-footer">
+            <e:EButton name="help-button" text="?" class="e-button--square e-button--round" />
+            <ui:VisualElement class="flex-spacer" />
+            <ui:VisualElement name="footer-icons" class="footer-icons" />
+        </ui:VisualElement>
+    </s:InventoryWindow>
+</ui:UXML>

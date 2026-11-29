@@ -1,0 +1,23 @@
+/* ===== ENameplate (World UI) ===== */
+.e-nameplate {
+    align-items: center;
+}
+.e-nameplate__name {
+    font-size: 10px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.9);
+    -unity-text-align: middle-center;
+}
+.e-nameplate__bar {
+    width: 40px;
+    height: 5px;
+    margin-top: 1px;
+}
+.e-nameplate--enemy .e-nameplate__name {
+    color: rgb(255, 150, 140);
+}
+.e-nameplate--ally .e-nameplate__name {
+    color: rgb(150, 230, 255);
+}

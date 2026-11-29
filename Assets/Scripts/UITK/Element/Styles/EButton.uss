@@ -1,0 +1,66 @@
+/* ===== EButton: 눌림은 색만 어둡게(도트 규칙) ===== */
+.e-button {
+    margin: 0;
+    padding: 2px 8px;
+    min-height: 20px;
+    border-width: 1px;
+    border-radius: 3px;
+    border-color: var(--e-border-dark);
+    background-color: var(--e-button);
+    color: var(--e-text);
+    -unity-font-style: bold;
+    font-size: 11px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    -unity-text-align: middle-center;
+    transition-property: background-color;
+    transition-duration: 0.06s;
+}
+.e-button:hover {
+    background-color: var(--e-button-hover);
+}
+.e-button:active {
+    background-color: rgb(46, 54, 66);
+    -unity-background-image-tint-color: rgb(160, 160, 160);
+    color: rgb(190, 196, 204);
+}
+.e-button:disabled {
+    opacity: 0.45;
+}
+.e-button__icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+}
+
+/* 변형: 밝은 버튼, 강조 버튼, 둥근 버튼, 정사각 버튼 */
+.e-button--light {
+    background-color: rgb(232, 236, 240);
+    color: rgb(40, 48, 60);
+    border-color: rgb(150, 160, 172);
+}
+.e-button--light:hover {
+    background-color: rgb(248, 250, 252);
+}
+.e-button--light:active {
+    background-color: rgb(196, 202, 210);
+    color: rgb(60, 66, 76);
+}
+.e-button--accent {
+    background-color: var(--e-accent-dark);
+    border-color: rgb(20, 70, 90);
+}
+.e-button--accent:hover {
+    background-color: rgb(52, 146, 178);
+}
+.e-button--round {
+    border-radius: 10px;
+    padding: 2px 12px;
+}
+.e-button--square {
+    width: 22px;
+    height: 22px;
+    min-height: 22px;
+    padding: 0;
+}

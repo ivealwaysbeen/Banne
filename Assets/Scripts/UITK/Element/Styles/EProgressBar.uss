@@ -1,0 +1,31 @@
+/* ===== EProgressBar ===== */
+.e-progress {
+    height: 12px;
+    justify-content: center;
+}
+.e-progress__track {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.55);
+    border-width: 1px;
+    border-color: var(--e-border-dark);
+    border-radius: 2px;
+    overflow: hidden;
+}
+.e-progress__fill {
+    height: 100%;
+    background-color: rgb(226, 72, 72);
+}
+.e-progress__label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    -unity-text-align: middle-center;
+    font-size: 9px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.9);
+}
+.e-progress--mp .e-progress__fill { background-color: rgb(64, 132, 236); }
+.e-progress--exp .e-progress__fill { background-color: rgb(236, 200, 64); }
+.e-progress--quest .e-progress__fill { background-color: rgb(100, 200, 120); }

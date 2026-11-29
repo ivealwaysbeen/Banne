@@ -1,0 +1,164 @@
+/* ===== ESlider / ETextField / EDropdown / ETabView / EScrollView ===== */
+.e-slider {
+    margin: 0;
+    padding: 4px 0;          /* 넓은 터치 영역 */
+}
+.e-slider > .unity-label {
+    min-width: 60px;
+    color: var(--e-text);
+}
+.e-slider .unity-base-slider__tracker {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-color: var(--e-border-dark);
+}
+.e-slider .unity-base-slider__dragger {
+    background-color: var(--e-accent);
+    border-color: rgb(20, 70, 90);
+}
+
+.e-textfield {
+    margin: 0;
+}
+.e-textfield > .unity-base-text-field__input {
+    background-color: rgba(0, 0, 0, 0.45);
+    border-color: var(--e-border);
+    border-radius: 10px;
+    color: var(--e-text);
+    padding: 2px 8px;
+    min-height: 20px;
+}
+.e-textfield:focus > .unity-base-text-field__input {
+    border-color: var(--e-accent);
+}
+
+.e-dropdown {
+    flex-direction: row;
+    align-items: center;
+}
+.e-dropdown__label {
+    min-width: 60px;
+}
+.e-dropdown__field {
+    flex-grow: 1;
+    justify-content: space-between;
+    padding: 2px 6px;
+}
+.e-dropdown__value {
+    flex-grow: 1;
+    -unity-text-align: middle-left;
+    color: var(--e-text);
+}
+.e-dropdown__arrow {
+    width: 0;
+    height: 0;
+    border-left-width: 4px;
+    border-right-width: 4px;
+    border-top-width: 5px;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: var(--e-text-muted);
+}
+.e-dropdown-blocker {
+    background-color: rgba(0, 0, 0, 0);
+}
+.e-dropdown-menu {
+    background-color: var(--e-panel-2);
+    border-width: 1px;
+    border-color: var(--e-accent-dark);
+    border-radius: 3px;
+    padding: 2px;
+}
+.e-dropdown-menu__option {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    min-height: 24px;               /* 터치 친화 높이 */
+    -unity-text-align: middle-left;
+    justify-content: flex-start;
+    -unity-font-style: normal;
+}
+.e-dropdown-menu__option:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.e-dropdown-menu__option--selected {
+    color: var(--e-accent);
+    -unity-font-style: bold;
+}
+
+/* 탭 */
+.e-tabview .unity-tab-view__header-container {
+    flex-direction: row;
+    flex-shrink: 0;
+}
+.e-tab .unity-tab__header {
+    flex-grow: 1;
+    min-width: 0;
+    height: 20px;
+    margin-right: 2px;
+    padding: 0 4px;
+    background-color: var(--e-panel-3);
+    border-width: 1px;
+    border-color: var(--e-border-dark);
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    justify-content: center;
+}
+.e-tab .unity-tab__header:hover {
+    background-color: rgb(80, 94, 114);
+}
+.e-tab .unity-tab__header:checked {
+    background-color: var(--e-accent-dark);
+    border-color: var(--e-accent);
+}
+.e-tab .unity-tab__header-label {
+    font-size: 11px;
+    -unity-font-style: bold;
+    color: var(--e-text-muted);
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+}
+.e-tab .unity-tab__header:checked .unity-tab__header-label {
+    color: rgb(255, 255, 255);
+}
+.e-tab .unity-tab__header-underline {
+    display: none;
+}
+.e-tab__badge {
+    position: absolute;
+    top: -4px;
+    right: -3px;
+    min-width: 12px;
+    height: 12px;
+    padding: 0 3px;
+    border-radius: 6px;
+    background-color: var(--e-warn);
+    color: rgb(255, 255, 255);
+    font-size: 8px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+.e-tab__badge--dot {
+    min-width: 7px;
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    top: -2px;
+    right: -1px;
+}
+.e-tabview .unity-tab-view__content-container {
+    flex-grow: 1;
+}
+
+/* 스크롤은 "남는 공간만" 채운다. flex-basis가 auto면 긴 내용(가상화 목록은 행 수 × 높이)이
+   기준 크기가 되어, 공간이 모자랄 때 형제 요소들이 크기 비율대로 눌려 납작해진다. */
+.e-scroll {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+}
+/* 드롭다운 목록은 내용 높이(최대 max-height)만큼 */
+.e-scroll.e-dropdown-menu {
+    flex-grow: 0;
+    flex-basis: auto;
+}

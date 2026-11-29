@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:e="UITK.Element" xmlns:s="UITK.Samples">
+    <s:SettingsWindow title="SETTINGS" class="settings-window">
+        <ui:VisualElement class="page-dark settings-page">
+            <ui:Label text="사운드" class="settings-caption" />
+            <ui:VisualElement class="settings-row">
+                <e:ESlider name="bgm-slider" label="배경음" low-value="0" high-value="100" value="70" step="5" class="settings-slider" />
+                <ui:Label name="bgm-value" text="70" class="settings-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="settings-row">
+                <e:ESlider name="sfx-slider" label="효과음" low-value="0" high-value="100" value="85" step="5" class="settings-slider" />
+                <ui:Label name="sfx-value" text="85" class="settings-value" />
+            </ui:VisualElement>
+            <ui:Label text="게임" class="settings-caption" />
+            <e:EDropdown name="language" label="언어" class="settings-dropdown" />
+            <ui:Toggle name="show-nameplates" label="이름표 표시" class="settings-toggle" />
+            <ui:RadioButtonGroup name="quality" label="그래픽" class="settings-radio" />
+            <ui:Foldout text="고급 설정" value="false" class="settings-foldout">
+                <ui:Toggle label="데미지 숫자 표시" value="true" class="settings-toggle" />
+                <ui:IntegerField label="최대 FPS" value="60" class="settings-int" />
+            </ui:Foldout>
+            <ui:Label name="scale-info" text="" class="settings-info" />
+            <ui:VisualElement class="settings-buttons">
+                <e:EButton name="test-dialog" text="다이얼로그" />
+                <e:EButton name="test-toast" text="토스트" />
+                <e:EButton name="reset-positions" text="위치 초기화" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </s:SettingsWindow>
+</ui:UXML>

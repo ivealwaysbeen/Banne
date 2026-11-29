@@ -1,0 +1,57 @@
+/* ===== EWindow ===== */
+.e-window {
+    background-color: var(--e-panel);
+    border-width: 1px;
+    border-color: var(--e-border);
+    border-radius: 4px;
+    padding: 0 6px 6px 6px;
+    min-width: 120px;
+}
+.e-window--dragging {
+    opacity: 0.92;
+}
+.e-window__header {
+    flex-direction: row;
+    align-items: center;
+    height: 24px;
+    flex-shrink: 0;
+}
+.e-window__title {
+    flex-grow: 1;
+    color: var(--e-gold);
+    -unity-font-style: bold;
+    font-size: 12px;
+    padding-left: 2px;
+}
+.e-window__header-extra {
+    flex-direction: row;
+    align-items: center;
+}
+.e-window__header-extra > .e-button {
+    margin-left: 2px;
+}
+.e-window__close {
+    width: 18px;
+    height: 18px;
+    min-height: 18px;
+    padding: 0;
+    margin-left: 4px;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    font-size: 14px;
+    color: var(--e-text-muted);
+}
+.e-window__close:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--e-text);
+}
+.e-window__content {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+/* 세로 모드: 기능은 같고 크기만 화면에 맞춤 */
+.portrait .e-window {
+    max-width: 100%;
+    max-height: 100%;
+}
